@@ -1,4 +1,4 @@
-<img src="logo.svg" width="96" align="right" alt="">
+<img src="logo.svg" width="48" align="right" alt="">
 
 # vectorlists
 
