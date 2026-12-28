@@ -1,0 +1,14 @@
+name: A comparison is unfair or wrong
+description: A better setting for a system we measured, or a fault in a number
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which system, and which table or number
+    validations: { required: true }
+  - type: textarea
+    id: better
+    attributes:
+      label: What should be different
+      description: The setting, version or method you would use, and why
+    validations: { required: true }

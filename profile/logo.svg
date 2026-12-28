@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Three lists of rows; the nearest rows of one list are marked">
+  <rect width="512" height="512" fill="#14304f"/>
+  <g fill="#5f7f9f">
+    <circle cx="116" cy="136" r="26"/><circle cx="209" cy="136" r="26"/><circle cx="302" cy="136" r="26"/><circle cx="395" cy="136" r="26"/>
+    <circle cx="116" cy="376" r="26"/><circle cx="209" cy="376" r="26"/><circle cx="302" cy="376" r="26"/><circle cx="395" cy="376" r="26"/>
+  </g>
+  <rect x="62" y="202" width="388" height="108" rx="54" fill="#ffffff"/>
+  <circle cx="116" cy="256" r="26" fill="#b9c6d3"/><circle cx="209" cy="256" r="30" fill="#f28c28"/><circle cx="302" cy="256" r="30" fill="#f28c28"/><circle cx="395" cy="256" r="26" fill="#b9c6d3"/>
+</svg>
